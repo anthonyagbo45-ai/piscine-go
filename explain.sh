@@ -1,6 +1,8 @@
 #!/bin/bash
 
-echo "123456"
+echo "John Doe"
+
+echo "Interview Number == 7"
 
 echo "Rea Ferrari"
 
