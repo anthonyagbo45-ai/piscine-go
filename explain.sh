@@ -1,10 +1,8 @@
 #!/bin/bash
 
-echo "John Doe"
+echo "123456"
 
-echo "Interview number: 7"
-
-echo "Car: Black Toyota"
+echo "Rea Ferrari"
 
 echo "Other suspects:"
 echo "Rose Adam"
