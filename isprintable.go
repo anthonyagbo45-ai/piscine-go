@@ -1,5 +1,3 @@
-
-Go
 package piscine
 
 func IsPrintable(s string) bool {
