@@ -30,3 +30,15 @@ func TrimAtoi(s string) int {
 		return 0
 	}
 }
+
+func Numeric(s string) bool {
+	r := []rune(s)
+	tr := false
+	for i := range r {
+		if r[i] >= 48 && r[i] <= 57 {
+			tr = true
+			break
+		}
+	}
+	return tr
+}
