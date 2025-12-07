@@ -9,7 +9,6 @@ import (
 func DealAPackOfCards(deck []int) {
 	for player := 0; player <= 4; player++ {
 		fmt.Printf("Player: ", player)
-
 		start := player * 4
 		end := start + 2
 
